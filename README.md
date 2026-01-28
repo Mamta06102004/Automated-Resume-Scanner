@@ -1,6 +1,9 @@
 # Automated-Resume-Scanner
 An AI-powered tool that compares resumes with job descriptions using sentence embeddings to generate an ATS-style match score.
 
+## 🔗 Live Demo
+👉 https://automated-resume-scanner-lpixahfc7kdulpwqvbrmyt.streamlit.app/
+
 ## ✨ Project Overview
 Recruiters use Applicant Tracking Systems (ATS) to filter resumes before human review.  
 This project simulates an ATS by intelligently comparing resume content with job requirements and providing a clear match score.
